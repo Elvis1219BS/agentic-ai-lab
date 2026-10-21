@@ -1,0 +1,4 @@
+strands-agents[anthropic,gemini]>=1.61
+strands-agents-tools>=0.8
+python-dotenv>=1.2
+mcp[cli]>=1.28,<2
